@@ -33,10 +33,10 @@ export default function Navbar() {
     <nav
       ref={navRef}
       id="navbar"
-      className={`fixed top-0 left-0 right-0 z-50 transition-all duration-500 ${
+      className={`fixed top-0 left-0 right-0 z-50 transition-all duration-500 border-b ${
         scrolled
-          ? 'glass py-3'
-          : 'py-6 bg-transparent'
+          ? 'glass py-3 border-white/10 shadow-lg'
+          : 'py-6 bg-transparent border-transparent'
       }`}
     >
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex items-center justify-between">
@@ -97,7 +97,7 @@ export default function Navbar() {
 
       {/* Mobile Menu */}
       <div
-        className={`md:hidden absolute top-full left-0 right-0 glass overflow-hidden transition-all duration-500 ${
+        className={`md:hidden absolute top-full left-0 right-0 glass border-b border-white/10 overflow-hidden transition-all duration-500 ${
           mobileOpen ? 'max-h-60 opacity-100' : 'max-h-0 opacity-0'
         }`}
       >

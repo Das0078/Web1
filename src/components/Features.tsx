@@ -1,5 +1,4 @@
-import { HiLightningBolt, HiShieldCheck, HiChartBar, HiCode, HiServer } from 'react-icons/hi'
-import { HiSparkles } from 'react-icons/hi2'
+import { Zap, ShieldCheck, BarChart3, Code2, Server, Sparkles } from 'lucide-react'
 import RadialOrbitalTimeline from './ui/radial-orbital-timeline'
 
 const featuresData = [
@@ -9,7 +8,7 @@ const featuresData = [
     date: "Instant",
     content: "Push to production in seconds with zero-downtime deployments. Our edge network ensures your app loads instantly, everywhere.",
     category: "Performance",
-    icon: HiLightningBolt,
+    icon: Zap,
     relatedIds: [4, 5],
     status: "completed" as const,
     energy: 100,
@@ -21,7 +20,7 @@ const featuresData = [
     date: "Certified",
     content: "SOC 2 Type II certified with end-to-end encryption, SSO, RBAC, and audit logs. Military-grade protection for your data.",
     category: "Security",
-    icon: HiShieldCheck,
+    icon: ShieldCheck,
     relatedIds: [3, 4],
     status: "completed" as const,
     energy: 95,
@@ -33,7 +32,7 @@ const featuresData = [
     date: "Live",
     content: "Track every metric that matters with live dashboards, custom reports, and AI-powered insights that surface actionable intelligence.",
     category: "Insights",
-    icon: HiChartBar,
+    icon: BarChart3,
     relatedIds: [2, 6],
     status: "in-progress" as const,
     energy: 85,
@@ -45,7 +44,7 @@ const featuresData = [
     date: "Unified",
     content: "Beautiful, intuitive APIs with SDKs for every major language. Ship integrations in hours, not weeks. Full GraphQL & REST support.",
     category: "DevEx",
-    icon: HiCode,
+    icon: Code2,
     relatedIds: [1, 5],
     status: "completed" as const,
     energy: 90,
@@ -57,7 +56,7 @@ const featuresData = [
     date: "Elastic",
     content: "Auto-scaling infrastructure that handles 10 or 10 million requests per second. Pay only for what you use, scale without limits.",
     category: "Infrastructure",
-    icon: HiServer,
+    icon: Server,
     relatedIds: [1, 4],
     status: "pending" as const,
     energy: 100,
@@ -69,7 +68,7 @@ const featuresData = [
     date: "Smart",
     content: "Built-in AI that writes code, debugs issues, and optimizes performance. Like having a senior engineer available 24/7.",
     category: "AI",
-    icon: HiSparkles,
+    icon: Sparkles,
     relatedIds: [3, 4],
     status: "pending" as const,
     energy: 75,

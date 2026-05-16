@@ -1,6 +1,6 @@
 "use client";
 import { useState, useEffect, useRef } from "react";
-import { HiArrowRight, HiLink, HiLightningBolt as HiZap } from "react-icons/hi";
+import { ArrowRight, Link, Zap } from "lucide-react";
 import { Badge } from "@/components/ui/badge";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { cn } from "@/lib/utils";
@@ -275,7 +275,7 @@ export default function RadialOrbitalTimeline({
                       <div className="space-y-2 pt-3 border-t border-border">
                         <div className="flex justify-between items-center text-[10px]">
                           <span className="flex items-center text-text-muted">
-                            <HiZap className="mr-1" style={{ color: item.color }} />
+                            <Zap className="mr-1 w-3 h-3" style={{ color: item.color }} />
                             Efficiency
                           </span>
                           <span className="font-mono" style={{ color: item.color }}>{item.energy}%</span>
@@ -295,7 +295,7 @@ export default function RadialOrbitalTimeline({
                       {item.relatedIds.length > 0 && (
                         <div className="mt-4 pt-3 border-t border-border">
                           <div className="flex items-center mb-2">
-                            <HiLink className="text-text-muted mr-1 w-3 h-3" />
+                            <Link className="text-text-muted mr-1 w-3 h-3" />
                             <h4 className="text-[9px] uppercase tracking-widest font-bold text-text-muted">
                               Connected
                             </h4>
@@ -328,7 +328,7 @@ export default function RadialOrbitalTimeline({
                                   }}
                                 >
                                   {relatedItem?.title}
-                                  <HiArrowRight className="ml-1 opacity-50" />
+                                  <ArrowRight className="ml-1 w-3 h-3 opacity-50" />
                                 </button>
                               );
                             })}

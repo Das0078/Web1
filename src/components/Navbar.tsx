@@ -33,13 +33,13 @@ export default function Navbar() {
     <nav
       ref={navRef}
       id="navbar"
-      className={`fixed border-2 h-[5vh] top-0 left-0 right-0 z-50 transition-all duration-500 ${
+      className={`fixed top-0 left-0 right-0 z-50 transition-all duration-500 ${
         scrolled
           ? 'glass py-3'
-          : 'py-5 bg-transparent'
+          : 'py-6 bg-transparent'
       }`}
     >
-      <div className="max-w-7xl mx-auto  flex items-center justify-between">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex items-center justify-between">
         {/* Logo */}
         <a
           href="#"
@@ -75,7 +75,7 @@ export default function Navbar() {
           <a
             href="#cta"
             id="nav-get-started"
-            className="relative inline-block border-2 rounded-xl px-6 py-2.5"
+            className="px-6 py-2.5 rounded-xl bg-verse-600 text-white text-sm font-bold transition-all duration-300 hover:bg-verse-500 hover:shadow-lg hover:shadow-verse-500/25 active:scale-95"
           >
             Get Started
           </a>
@@ -115,7 +115,7 @@ export default function Navbar() {
           <a
             href="#cta"
             onClick={() => setMobileOpen(false)}
-            className="mt-2 text-center px-5 py-2.5 text-sm font-semibold text-white rounded-full bg-linear-to-r from-verse-600 to-verse-500"
+            className="mt-2 text-center px-5 py-3 text-sm font-bold text-white rounded-xl bg-verse-600 hover:bg-verse-500 transition-all shadow-lg shadow-verse-600/20 active:scale-95"
           >
             Get Started
           </a>

@@ -234,7 +234,7 @@ export default function RadialOrbitalTimeline({
                     boxShadow: isRelated ? `0 0 20px ${item.color}44` : undefined
                   }}
                 >
-                  <Icon className="w-6 h-6" />
+                  <Icon color={item.color} className="w-6 h-6" />
                 </div>
 
                 {/* Node Title */}
@@ -243,7 +243,7 @@ export default function RadialOrbitalTimeline({
                     "absolute top-16 left-1/2 -translate-x-1/2 whitespace-nowrap text-[10px] font-bold tracking-widest uppercase transition-all duration-500",
                     isExpanded ? "opacity-100 scale-110" : "text-text-muted opacity-60"
                   )}
-                  style={{ color: isExpanded ? 'white' : (isRelated ? item.color : undefined) }}
+                  style={{ color: isExpanded ? item.color : (isRelated ? item.color : item.color) }}
                 >
                   {item.title}
                 </div>

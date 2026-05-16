@@ -86,16 +86,16 @@ export default function Hero() {
       {/* Hero Content Overlay */}
       <div className="relative z-10 max-w-5xl mx-auto px-6 text-center flex flex-col items-center">
         {/* Badge */}
-        <div
+        {/* <div
           ref={badgeRef}
           className="inline-flex items-center gap-2 px-4 py-2 rounded-full glass text-xs font-medium text-verse-300 mb-8 opacity-0"
-        >
+        > */}
           {/* <span className="relative flex h-2 w-2">
             <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-verse-400 opacity-75" />
             <span className="relative inline-flex rounded-full h-2 w-2 bg-verse-500" />
           </span> */}
           {/* Now available — VerseIt Platform v3.0 */}
-        </div>
+        {/* </div> */}
 
         {/* Heading */}
         {/* <h1
@@ -117,7 +117,7 @@ export default function Hero() {
         </p> */}
 
         {/* CTA Buttons */}
-        <div ref={ctaRef} className="flex flex-col sm:flex-row items-center gap-4 opacity-0">
+        <div ref={ctaRef} className="flex flex-col mt-10 sm:flex-row items-center gap-4 opacity-0">
           <a
             href="#cta"
             id="hero-cta-primary"
